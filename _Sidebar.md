@@ -4,5 +4,5 @@
 * [UML Diagram](UML-Diagram)
 
 **Documentation**
-* Client
-* Server
+* [Client](Client)
+* [Server](Server)
